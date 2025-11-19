@@ -192,14 +192,16 @@ These links have sample click events distributed across the past week to demonst
 
 ### Create Link
 
+`POST /api/v1/links`
 ```json
-POST /api/v1/links
 {
   "slug": "my-link",
   "targetUrl": "https://example.com"
 }
+```
 
 Response:
+```json
 {
    "id": 1,
    "slug": "my-link",
@@ -211,10 +213,11 @@ Response:
 
 ### Get Daily Analytics
 
-```json
-GET /api/v1/analytics/clicks/daily?linkId=1
+
+`GET /api/v1/analytics/clicks/daily?linkId=1`
 
 Response:
+```json
 [
    {
       "date": "2024-01-15",
